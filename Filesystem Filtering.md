@@ -1,5 +1,3 @@
-# Filtering a filesystem
-
 ## OSX
 
 Any power OSX user is painfully familiar with .DS_Store, a file which OSX creates in any directory where the Finder is used. The only tool I know which transparently suppresses .DS_Store is [asepsis](http://asepsis.binaryage.com/) which offers this motivation, which I share:

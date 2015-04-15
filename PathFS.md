@@ -1,5 +1,3 @@
-# PathFS
-
 Here's my PATH. It's typical of command line users.
 
 ```bash

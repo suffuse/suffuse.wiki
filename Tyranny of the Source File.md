@@ -1,5 +1,3 @@
-# Tyranny of the Source File
-
 In every mainstream programming language, file-level divisions play a major role in code organization. Sometimes, a language will attempt to offer more nuanced avenues of demarcation, but such abstractions always leak because of the inflexible medium which lies underneath. And each file nurtures its own cluster of file-level boilerplate: copyright notices, function prototypes, imports, package declarations. Any language elements which must be coordinated with the file name or path are perpetual impediments to progress.
 
 Usually the content of this boilerplate is deterministic (that's why we call it boilerplate) so correctness requires that it be continuously derived from the external data which determines it. Without virtual files, this is impossible. In the best case, dependent files may be considered for regeneration on each build, which is wasteful but offers some hope of consistency.
