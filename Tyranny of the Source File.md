@@ -1,18 +1,18 @@
-# Programming: Tyranny of the File
+# Tyranny of the Source File
 
 In every mainstream programming language, file-level divisions play a major role in code organization. Sometimes, a language will attempt to offer more nuanced avenues of demarcation, but such abstractions always leak because of the inflexible medium which lies underneath. And each file nurtures its own cluster of file-level boilerplate: copyright notices, function prototypes, imports, package declarations. Any language elements which must be coordinated with the file name or path are perpetual impediments to progress.
 
 Usually the content of this boilerplate is deterministic (that's why we call it boilerplate) so correctness requires that it be continuously derived from the external data which determines it. Without virtual files, this is impossible. In the best case, dependent files may be considered for regeneration on each build, which is wasteful but offers some hope of consistency.
 
-Far more commonly, into each new file the boilerplate is copied, pasted, embedded, and manually customized for the local conditions. Afterward it drifts out of date from both the prototypical boilerplate (which itself changes over time) and from the specific data which populated the initial manual embedding.
+Far more commonly, the boilerplate is embedded into each file: copied, pasted, and manually customized for the current local conditions. Afterward it drifts out of date from both the prototypical boilerplate (which itself changes over time) and from the specific data which informed the initial manual embedding.
 
 Later, someone will change a filename and something unexpected will break, or a move between linux and OSX will reveal further breakage based on case-(in)sensitivity.
 
 Some unlucky drone will be tasked with patrolling the repository for brokenness.
 
-Ad hoc consistency checkers are written, catching some but not all of the inconsistent states which should never have been allowed to arise at all.
+Ad hoc consistency checkers will be written, catching some but not all of the inconsistent states which should never have been allowed to arise.
 
-Java for instance mandates this simple relationship between filename and class name.
+Java mandates this simple relationship between filename and class name.
 
 ```bash
 % javac Bar.java
@@ -21,6 +21,8 @@ public class Foo { }
        ^
 1 error
 ```
+
+Countless lines of java have been written differently than they would otherwise have been simply to avoid having to create yet another source file containing one line of logic swaddled in twenty boilerplate blankets.
 
 Scala dropped that requirement but introduced new ones.
 
