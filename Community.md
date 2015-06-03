@@ -1,7 +1,5 @@
 __Disclaimer: Enlish is not my native language, some sentences are awkward, please correct me__
 
-# Community
-
 If you feel you can contribute after reading this document, please send an email to `eecolor+suffuse@gmail.com`.
 
 We are currently setting up a Google group for questions and discussions.
