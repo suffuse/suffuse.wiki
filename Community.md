@@ -1,48 +1,50 @@
-__Disclaimer: Enlish is not my native language, some sentences are awkward, please correct me__
+If you feel you can contribute after reading this document, please email me at `eecolor+suffuse@gmail.com`.
 
-If you feel you can contribute after reading this document, please send an email to `eecolor+suffuse@gmail.com`.
-
-We are currently setting up a Google group for questions and discussions.
+We are currently setting up a Google group for general discussion.
 
 ## Vision
 
-We think this project is very important to help us build towards a better future and that you can help us get there.
+We envision this project as part of a better future, and you can help us arrive there.
+We firmly believe in the open source community. This video explains it well: [Drive: The surprising thruth about what motivates us](https://www.youtube.com/watch?v=u6XAPnuFjJc).
 
-We are firm believers in the open source community, I think this video explains it very well: [Drive: The surprising thruth about what motivates us](https://www.youtube.com/watch?v=u6XAPnuFjJc)
+A work of software and the community which creates and supports it are symbionts. A strong healthy community is necessary to build strong healthy software, and without such software there's no way to attract such a community.
 
-Good software means a good and healthy community that goes with it. With Suffuse we want to have both, growing together from the get-go.
+In Suffuse we are pursuing both, so as to grow together from the outset.
 
-We also believe that open source projects should have good coherence (or scope) and conceptual integrity when looking at it from a technical point of view. On the community side of things we see the value of roles performed by people.
+We believe the technical side of programming is important, but only in the context of the larger goal, and that there are other matters of comparable importance. Success in software depends on far more than source code. There are always many roles to play, and elements which are too often trivialized as "little" things are frequently neglected to the detriment of the project. There are no little things.
 
 ## Roles
 
-We are just at the start of this project and currently have only two roles:
+We're in the early days and only have these two roles:
 
 1. Erik - Community related affairs
-2. Paul - Maintaining project coherence and conceptual integrity
+2. Paul - Maintaining project coherence, scope, and conceptual integrity
 
-My hope is that this section grows as we get more people involved.
+We anticipate this list growing as more people become involved.
 
 ## Culture
 
 In other open source communities this might be called "Code of conduct".
 
-I want this project to have a friendly culture where we are not affraid to say what we think. Always try to figure out what the other person is trying to say instead of searching for words that might be incorrect. This goes both ways: Suffuse people are not trying to bash each other, they might have strong opinions, but their intention is never to diminish your value as a person.
+A culture in which people are afraid to say what they think is a culture which cannot produce excellent software. It can be a challenge to maintain a friendly culture and simultaneously facilitate open disagreement, but neither goal is expendable. In the interests of building and maintaining such a culture, this is some of what we expect from the participants:
 
-Discussions are good and should be considered a valuable resource.
+- Seek to understand the spirit of a message. Details are secondary.
+- Avoid ascribing motives or following inference chains. If in doubt, ask.
+- Be slow to take offense. People think what they think, it's not about you.
+- Be slow to give offense. Disagreement doesn't imply malice.
+
+Discussions are a valuable resource beyond the matter under discussion: regardless of the resolution, they serve to articulate the tradeoffs at work for all who follow.
 
 ## Contributing
 
-Suffuse is a huge project with enourmous potential. At various stages of the project we need enthousiastic people like you to join in and help.
+Suffuse is a huge project with enourmous potential. At various stages of the project we need enthusiastic people like you to join in and help.
 
-In real life I (Erik) have been leading a team of developers but I found it's not my greatest passion. If you enjoy being an active and driving force of the Suffuse community please contact me so we can make that a reality.
+In real life I (Erik) have been leading a team of developers but it's not my greatest passion. If you think you would enjoy helping shape the Suffuse community please [contact me](mailto:eecolor+suffuse@gmail.com) so we can make it a reality.
 
-Things we need (as far as I can see)
+Some of our early stage TODO list:
 
-- Documentation polishing: these documents are currently on a Wiki. Preferrably we would have a dedicated website that is kept up to date and open to contribution.
+- Documentation: these documents are currently on a Wiki. Preferrably we would have a dedicated website that is kept up to date and open to contribution.
 - A channel for feedback. We will set up a google group for Suffuse but I can imagine different parts of the Suffuse project require different channels.
 - A channel for project progress.
-- Someone who can manage different aspects of the community and can maintain an overview
-- People with specialized knowledge, mainly for guiding activity of sub-projects
-
-I realize this list is horribly incomplete, so if you feel you can contribute in this area, please contact me at `eecolor+suffuse@gmail.com`.
+- Someone to maintain an overview of the community effort
+- People with specialized knowledge guiding activity in key subprojects
