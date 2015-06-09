@@ -20,11 +20,11 @@ These studies have resulted in a what we now call [[Worthy principles|Worthy pri
 
 **Implementation details**
 
-The implementation details have been studied to the extend that we are now certain there are no obstacles in a future implementation. To say it more plainly: our vision is possible.
+The implementation details have been studied to the extent that we are now certain there are no obstacles in a future implementation. To say it more plainly: our vision is possible.
 
 **Use cases**
 
-We have gone to great lengths to try and classify those. You will find use cases in most of other documentation. Check the [[Roadmap|Roadmap]] to see some of the classifications we use.
+We have gone to great lengths to try and classify these. You will find use cases in most of the other documentation. Check the [[Roadmap|Roadmap]] to see some of the classifications we use.
 
 ## First exposure
 
@@ -37,4 +37,4 @@ We choose this Lambdaconf for multiple reasons:
 - Suffuse is a solution for a problem that has been created or caused by the gap between the commercial world and academic world. Lambdaconf attendees are (in our view) a good representation of the bridge we need to close the gap.
 - The functional world is known for shooting holes in 'unsound' ideas and thus is a good place for first exposure.
 
-Note that we have deliberately chosen to expose the idea of Suffuse before we had a 'ready to ship' product (or even a demo). Our vision is that in order for this project to succeed we need to collectively (with your help) shape it's evolution. It's well known in the software industry that an early feedback loop is of great importance.
+Note that we have deliberately chosen to expose the idea of Suffuse before we had a 'ready to ship' product (or even a demo). Our vision is that in order for this project to succeed we need to collectively (with your help) shape its evolution. It's well known in the software industry that an early feedback loop is of great importance.
