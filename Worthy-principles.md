@@ -2,15 +2,15 @@ This page contains a set of principles and ideas that we deem important. Note th
 
 ## Zero effort
 
-Do not introduce anything that requires more than a trivial amount of effort. Everything we require from a user should be rewarded with a 'never seen before' amount of return on investment. The question "How hard can it be to do ...?" should be rewarded with "Wow, that was easier than I thought".
+Do not introduce anything that requires more than a trivial amount of effort. Everything we require from a user should be rewarded with a 'never seen before' amount of return on investment. The question "How hard can it be to do?" should be rewarded with "Wow, that was easier than I thought."
 
 ## Accept the mess we created, provide a way to move forward
 
-We should not fight what already exists, not matter how bad it is. Instead we work with it, we provide a way to escape the current situation without altering it. This means it will never break again, we will be 100% backwards compatible. We will provide a layer that enables us to gradually improve the computing experience.
+We should not fight what already exists, not matter how bad it is. Instead we will work with it, and provide a way to escape the current situation without altering it. This means it will never break again: we will be 100% backwards compatible. We will provide a layer that enables us to gradually improve the computing experience.
 
 ## Opt-in
 
-We will not force users to do anything differently. It should be so easy and intuitive to work with and such an improvement that users will want to use Suffuse.
+We will not force users to do anything differently. It should be so easy and intuitive to work with, and such an improvement, that users will want to use Suffuse.
 
 ## Dog food everything
 
