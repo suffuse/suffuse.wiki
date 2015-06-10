@@ -17,7 +17,7 @@ trait Universe {
   type Path
   trait Filesystem {
     def apply(path: Path): Vfile
-    def attr[A: Key])(file: Vfile): A
+    def attr[A: Key](file: Vfile): A
   }
 }
 ```
