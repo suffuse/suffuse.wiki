@@ -8,7 +8,7 @@ The first phase of the project was a phase of exploration. The following themes 
 - Exploring implementation details
 - Analyzing use cases
 
-**Existing work**
+### Existing work
 
 The goal of these studies was to find out what is available and been done before. We carefully investigated the different approaches employed and the reasons this work has not become 'mainstream'. The main goals for our studies were:
 
@@ -18,11 +18,11 @@ The goal of these studies was to find out what is available and been done before
 
 These studies have resulted in a what we now call [[Worthy principles|Worthy principles]].
 
-**Implementation details**
+### Implementation details
 
 The implementation details have been studied to the extent that we are now certain there are no obstacles in a future implementation. To say it more plainly: our vision is possible.
 
-**Use cases**
+### Use cases
 
 We have gone to great lengths to try and classify these. You will find use cases in most of the other documentation. Check the [[Roadmap|Roadmap]] to see some of the classifications we use.
 
