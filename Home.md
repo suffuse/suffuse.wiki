@@ -1,1 +1,3 @@
-Welcome to the suffuse wiki!
+# Suffuse
+
+Virtual files are reactive files.
