@@ -3,14 +3,19 @@
 (To be) links to projects, papers, and other documentation relevant to the effort.
 
 ### [NTFS](https://en.wikipedia.org/wiki/NTFS)
+> NTFS (New Technology File System) is a proprietary file system developed by Microsoft.
 
 ### [Plan9](http://plan9.bell-labs.com/plan9/)
+> Plan 9 from Bell Labs is a research system developed at Bell Labs starting in the late 1980s.
 
 ### [FUSE](http://fuse.sourceforge.net/)
+> With FUSE it is possible to implement a fully functional filesystem in a userspace program.
 
 ### [ZFS](https://en.wikipedia.org/wiki/ZFS)
+> ZFS is a combined file system and logical volume manager designed by Sun Microsystems.
 
 ### [ReFS](https://en.wikipedia.org/wiki/ReFS)
+> Resilient File System (ReFS), codenamed "Protogon", is a Microsoft proprietary file system introduced with Windows Server 2012 with the intent of becoming the "next generation" file system after NTFS.
 
 ### [procfs](http://en.wikipedia.org/wiki/Procfs)
 > The proc filesystem (procfs) is a special filesystem in Unix-like operating systems that presents information about processes and other system information in a hierarchical file-like structure ...
