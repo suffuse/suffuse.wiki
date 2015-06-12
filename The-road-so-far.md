@@ -16,7 +16,7 @@ The goal of these studies was to find out what is available and been done before
 - To get a grip on possible implementation strategies
 - To get a feel for the user facing API's
 
-These studies have resulted in a what we now call [[Worthy principles|Worthy principles]].
+These studies have resulted in a what we now call [[Worthy principles|Worthy principles]]. Some of the work we looked at is listed under [[Related Work|Related Work]].
 
 ### Implementation details
 
