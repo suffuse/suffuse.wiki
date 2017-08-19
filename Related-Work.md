@@ -37,3 +37,6 @@
 
 ### [Inferno File Protocol, Styx](http://www.vitanuova.com/inferno/man/5/0intro.html)
 > The Inferno File Protocol, Styx, is used for messages between clients and servers. The current version of Styx is identical to Plan 9's 9P2000. A client transmits requests (T-messages) to a server, which subsequently returns replies (R-messages) to the client. The combined acts of transmitting (receiving) a request of a particular type, and receiving (transmitting) its reply is called a transaction of that type.
+
+### [JavaFS](https://github.com/puniverse/javafs)
+> Java filesystems as FUSE
